@@ -1,0 +1,43 @@
+.productCard {
+  display: grid;
+  list-style: none !important;
+  grid-template-columns: repeat(2, 1fr); /* This will make 2 equal columns */
+  gap: 30px; /* Recommended: Add spacing between cards */
+}
+.list .productCard {
+  grid-template-columns: repeat(1, 1fr);
+}
+.cardBody {
+  list-style: none !important;
+  width: 90%; /* 100px is too small — use full width unless you want tiny cards */
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  align-items: center; /* aligns image + text */
+  box-shadow: 3px 2px 6px #e8e5e5;
+  border-radius: 8px;
+  color: #000;
+}
+
+.image img {
+  max-width: 100px;
+  width: 100%;
+  height: auto; /* Add this for proper scaling */
+  object-fit: cover;
+}
+
+.title {
+  font-size: 14px; /* 13px is okay but 14px is more readable */
+  font-weight: 500;
+  word-break: word-break;
+  text-align: left;
+}
+
+.filter {
+  display: flex;
+  text: left;
+  align-items: left;
+  justify-content: flex-start;
+  gap: 30px;
+}
